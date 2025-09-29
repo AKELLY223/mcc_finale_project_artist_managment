@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mali_Kadi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- l'entête -->
+    <header>
+      <div class="container">
+        <h1>Mali_Kadi</h1>
+        <p>Découvrez la richesse musicale du Mali</p>
+      </div>
+    </header>
+    <!-- Navigation -->
+    <nav>
+      <div class="container">
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Artistes</a></li>
+          <li><a href="#">Genres</a></li>
+          <li><a href="#">A propos</a></li>
+          <li><a href="#">Contacté</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- Main -->
+    <main class="container">
+      <!-- section pour les controles rechercher par durée par genre ou via le champs de recherche -->
+      <section class="controls">
+        <div class="filters">
+          <!-- Filtre par genre -->
+          <div class="filter-group">
+            <label for="genre-filter">Filtrer par genre : </label>
+            <select id="genre-filter">
+              <option value="all">Tous les genres</option>
+            </select>
+          </div>
+          <!-- Filtre par duree -->
+          <div class="filter-group">
+            <label for="duration-filter">Durée : </label>
+            <select id="duration-filter">
+              <option value="all">Toutes les durées</option>
+              <option value="short">Moins de 3 min</option>
+              <option value="medium">3 à 5 min</option>
+              <option value="long">Plus de 5 min</option>
+            </select>
+          </div>
+          <!-- Champ de recherche -->
+          <div class="filter-group">
+            <label for="search">Rechercher : </label>
+            <input type="text" id="search" placeholder="Titre ou artistes..." />
+          </div>
+        </div>
+        <button class="btn">Ajouter une chanson</button>
+      </section>
+      <!-- section statistique -->
+      <section class="playlist-stats">
+        <!-- Nombre total de chansons -->
+        <div class="stat-card">
+          <h3>Nombre total</h3>
+          <p id="total-songs">0</p>
+        </div>
+        <!-- Nombre total d'artistes -->
+        <div class="stat-card">
+          <h3>Artistes</h3>
+          <p id="total-artists">0</p>
+        </div>
+
+        <!-- Nombre total de genres -->
+        <div class="stat-card">
+          <h3>Genres</h3>
+          <p id="total-genres">0</p>
+        </div>
+
+        <!-- Nombre total d'heures -->
+        <div class="stat-card">
+          <h3>Durée Total</h3>
+          <p id="total-duration">0</p>
+        </div>
+      </section>
+
+      <!-- section chansons -->
+      <section class="playlist-grid" id="playlist-container">
+        <!-- js vas remplir -->
+
+        <!-- 1 -->
+        <div class="song-card">
+          <div class="song-image">
+            <div class="song-basic-info">
+              <h3>Mali_Code Center</h3>
+              <span class="song-artist">Javascript</span>
+            </div>
+          </div>
+          <div class="song-details">
+            <div class="song-meta">
+              <span class="song-genre">programmation</span>
+              <span class="song-duration"
+                ><i class="fa-solid fa-clock"></i>05:05</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- 1 -->
+        <div class="song-card">
+          <div class="song-image">
+            <div class="song-basic-info">
+              <h3>Mali_Code Center</h3>
+              <span class="song-artist">Javascript</span>
+            </div>
+          </div>
+          <div class="song-details">
+            <div class="song-meta">
+              <span class="song-genre">programmation</span>
+              <span class="song-duration"
+                ><i class="fa-solid fa-clock"></i>05:05</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- 1 -->
+        <div class="song-card">
+          <div class="song-image">
+            <div class="song-basic-info">
+              <h3>Mali_Code Center</h3>
+              <span class="song-artist">Javascript</span>
+            </div>
+          </div>
+          <div class="song-details">
+            <div class="song-meta">
+              <span class="song-genre">programmation</span>
+              <span class="song-duration"
+                ><i class="fa-solid fa-clock"></i>05:05</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- 1 -->
+        <div class="song-card">
+          <div class="song-image">
+            <div class="song-basic-info">
+              <h3>Mali_Code Center</h3>
+              <span class="song-artist">Javascript</span>
+            </div>
+          </div>
+          <div class="song-details">
+            <div class="song-meta">
+              <span class="song-genre">programmation</span>
+              <span class="song-duration"
+                ><i class="fa-solid fa-clock"></i>05:05</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- section pour les pages -->
+      <section class="pagination">
+        <button id="prev-page" class="btn" disabled>Précédant</button>
+        <div id="page-numbers">
+          <span class="page-number">1</span>
+          <span class="page-number">2</span>
+          <span class="page-number">3</span>
+          <span class="page-number">4</span>
+        </div>
+        <button id="next-page" class="btn" disabled>Suivant</button>
+      </section>
+    </main>
+
+    <!-- fenetre pour ajouter une chanson -->
+    <div id="add-song-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Ajouter une nouvelle chanson</h2>
+        <form id="song-form">
+          <div class="form-group">
+            <label for="song-title">Titre : </label>
+            <input type="text" id="song-title" required />
+          </div>
+
+          <div class="form-group">
+            <label for="song-artist">Artiste : </label>
+            <input type="text" id="song-artist" required />
+          </div>
+
+          <div class="form-group">
+            <label for="song-genre">Genre : </label>
+            <input type="text" id="song-genre" required />
+          </div>
+
+          <div class="form-group">
+            <label for="song-title">Durée (en secondes) : </label>
+            <input type="number" id="song-duration" required />
+          </div>
+
+          <button type="submit" class="btn">Ajouter</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <!-- A propos de nous -->
+          <div class="footer-section about">
+            <h3>A propos de Mali_Kadi</h3>
+            <p>
+              Une collection des plus belles musiques du Mali, Célébrant la
+              richesse culturelle et artistique du pays.
+            </p>
+          </div>
+          <!-- Liens vers les pages -->
+          <div class="footer-section links">
+            <h3>Liens rapides</h3>
+            <ul>
+              <li><a href="#">Accueil</a></li>
+              <li><a href="#">Artistes</a></li>
+              <li><a href="#">Genres</a></li>
+              <li><a href="#">A propos</a></li>
+              <li><a href="#">Contacté</a></li>
+            </ul>
+          </div>
+
+          <!-- Nous contacte via facebook uoutub -->
+          <div class="footer-section contact">
+            <h3>Contacter nous</h3>
+            <p>contact@malikadi.com</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-solid fa-map"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Mali_Kadi | Tous droits réservés
+      </div>
+    </footer>
+  </body>
+</html>
